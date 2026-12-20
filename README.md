@@ -78,7 +78,7 @@ I hold an **MS in Computer Science from the Illinois Institute of Technology (GP
 
 <h3 align="left">📄 Publications:</h3>
 
-- **Car Damage Detection using Computer Vision**
+- **[Car Damage Detection using Computer Vision](https://www.jetir.org/papers/JETIR2311193.pdf)**
 
 <h3 align="left">🛠️ Skills:</h3>
 
